@@ -1,6 +1,6 @@
 # What is Lifestyle
 
-Lifestyle is a third party modification for Project Zomboid made by a small team of dedicated modders and first released in March, 2023. It's a project born out of love and appreciation for both the aforementioned game and the old sims games nostalgia.
+Lifestyle is a third party modification for Project Zomboid made by a small [team](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators) of dedicated modders and first released in March, 2023. It's a project born out of love and appreciation for both the aforementioned game and the old sims games nostalgia.
 
 It's also referred as "Angry's Lifestyle", where "Angry" is the mod's creator pseudonym. It servers as both a way to credit the creator and as a nod to the way some games used to credit their lead developers by adding their names to the title.
 
