@@ -1,5 +1,41 @@
 # Collaborators 
 
-Lifestyle was first imagined and created by Angry. During development it received and continues to receive the support of some wonderful and talented people. Here's their names, in no particular order:
-
-Dhireal
+Lifestyle was created and developed by Angry. The mod received and continues to receive the support of some wonderful and talented people. Here's their names, in no particular order:
+***
+### Dhireal
+- for their friendship and amazing sound work for both the banjo and flute
+***
+### Ross
+- for their good counsel and faith
+***
+### CristoElMago
+- for their great suggestions regarding the meditation activity 
+***
+### Gabester
+- for their support and beautiful design of the DJ Booth
+***
+### Samu o Leao
+- for their companionship and countless testing sessions
+***
+### Ruby
+- for their kind support and Russian translation 
+***
+### DR Nitropic
+- for their work on the Spanish Translation 
+***
+### Steelixian
+- for their help with testing multiplayer features
+***
+### Lore11
+- for their work on the Italian Translation
+***
+### TW_Billy
+- for their work on the Chinese Translation 
+***
+### Special thanks / Honorable Mentions
+- Dane
+- AgentCayde
+- Konijima
+- SammiBlu
+- Naelys
+- Buffy
