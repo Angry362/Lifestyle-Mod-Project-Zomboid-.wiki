@@ -12,7 +12,7 @@ Lifestyle was created and developed by Angry. The mod received and continues to 
 - for their great suggestions regarding the meditation activity 
 ***
 ### Gabester
-- for their support and beautiful design of the DJ Booth
+- for their support and beautiful design of the DJ Booth (with the help of melo's_tiles)
 ***
 ### Samu o Leao
 - for their companionship and countless testing sessions
@@ -39,3 +39,4 @@ Lifestyle was created and developed by Angry. The mod received and continues to 
 - SammiBlu
 - Naelys
 - Buffy
+- Zlobenia
