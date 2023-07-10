@@ -32,9 +32,13 @@ Lifestyle was created and developed by Angry. The mod received and continues to 
 ### TW_Billy
 - for their work on the Chinese Translation 
 ***
+### DOM1NO
+- for their work on the Polish Translation
+***
 ### Special thanks / Honorable Mentions
 - Dane
 - AgentCayde
+- Ptd007
 - TheLeviathan
 - SammiBlu
 - Naelys
