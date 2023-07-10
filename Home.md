@@ -12,13 +12,12 @@
 ***
 
 > ## FEATURES
->* Meditation
->* Playable Instruments
->* Addon framework
->* Dancing
->* DJ Booth 
->* Jukebox
->* Disco ball
+>* Skills
+>* Traits
+>* Activities
+>* Items
+>* Tiles
+>* Addon Framework
 
 ***
 
