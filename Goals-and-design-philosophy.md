@@ -20,7 +20,7 @@ In the process of adding a new feature we consider it's impact on gameplay and o
 
 While we hold no opinion for or against commissioned work, Lifestyle does not and will never add or rework a feature in exchange for payment, nor will accept or prioritize suggestions based on donations. This mod is a passion project with zero profit in mind and is not for sale. We're currently not accepting donations, but this might change in the future in the form of an anonymous donation that offers nothing but our appreciation in return.
 
-* **Modular and compatible**
+* **Modularity and compatibility**
 
 With compatibility in mind we try to avoid making global changes or overriding vanilla files when possible. Features are added with compatibility in mind and we'll strive to fix any incompatibility caused by Lifestyle, but we're unlikely to spend time and effort patching incompatibilities caused by other mods as it can quickly devolve into a game of wack-a-mole. In the same vein, new features are added in a modular way, which allows them to be  easily expanded upon later either by ourselves or by the community.
 
@@ -40,4 +40,4 @@ Most of us are not professional game designers and only do modding as a hobby an
 
 This is the question Lifestyle seeks to answer. It's #1 goal is to improve a rather forgotten aspect of the game by adding activities and mechanics that expand on the characters, giving them more personality and options for things to do and skills to improve that aren't directly related to killing and surviving. You may forget the mod is installed during those few first days when you're constantly battling for your life, but once you've settled then it's at this moment that the mod truly shines.
 
-Another goal of Lifestyle is to expand into different aspects of life trough it's different branches. "Lifestyle: Hobbies", as the name implies, focuses on providing hobby activities
+Another goal is to expand into life after the apocalypse trough different aspects which are separated into branches of the main mod. Lifestyle: Hobbies, as the name implies, focuses on providing hobby activities to the game. As it was the first branch to be released it also contains the main mod functionalities which are required by all other branches. Other branches being worked on are Lifestyle: Weird and Lifestyle: Social Butterfly (names may change).
