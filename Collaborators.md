@@ -35,7 +35,7 @@ Lifestyle was created and developed by Angry. The mod received and continues to 
 ### Special thanks / Honorable Mentions
 - Dane
 - AgentCayde
-- Konijima
+- TheLeviathan
 - SammiBlu
 - Naelys
 - Buffy
