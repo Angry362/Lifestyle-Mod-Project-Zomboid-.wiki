@@ -5,7 +5,7 @@
 ***
 
 > ## INTRODUCTION
->* What is Lifestyle
+>* [What is Lifestyle ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle)
 >* Goals and philosophy 
 >* The team
 
