@@ -12,7 +12,7 @@
 ***
 
 > ## FEATURES
->* Skills
+>* [Skills](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Skills)
 >* Traits
 >* Activities
 >* Items
