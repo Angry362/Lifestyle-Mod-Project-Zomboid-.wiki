@@ -6,11 +6,11 @@ Much like the vanilla ones, Lifestyle skills serve as a way to track and determi
 
 ## List of Skills
 
-| Skill Name  | Range of Activities | Positive Traits | Negative Traits | Passive |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| Meditation  | Meditation  | Disciplined  | Couch Potato  | No  |
-| Music  | Playing Instruments, DJ Booth  | Virtuoso, Keen Hearing, Dextrous, Desensitized, Brave  | Tone-Deaf, Hard of Hearing, Deaf, Clumsy, Coward  | No  |
-| Dancing | Dance to Jukebox, DJ Booth  | Party Animal  | Killjoy  | No  |
+| Skill Name  | Range of Activities | Positive Traits | Negative Traits | Passive | Introduced by |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Meditation  | Meditation  | Disciplined  | Couch Potato  | No | Lifestyle: Hobbies |
+| Music  | Playing Instruments, DJ Booth  | Virtuoso, Keen Hearing, Dextrous, Desensitized, Brave  | Tone-Deaf, Hard of Hearing, Deaf, Clumsy, Coward  | No | Lifestyle: Hobbies (Music Update) |
+| Dancing | Dance to Jukebox, DJ Booth  | Party Animal  | Killjoy  | No  | Lifestyle: Hobbies (Disco Update) |
 ***
 ### Meditation
 
