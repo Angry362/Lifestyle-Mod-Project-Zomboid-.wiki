@@ -8,6 +8,7 @@
 >* [What is Lifestyle ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle)
 >* [Goals and Design Philosophy ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Goals-and-design-philosophy)
 >* [Collaborators](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators)
+>* Releases
 
 ***
 
