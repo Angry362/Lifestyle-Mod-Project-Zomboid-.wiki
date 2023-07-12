@@ -14,6 +14,8 @@ Much like the vanilla ones, Lifestyle skills serve as a way to track and determi
 ***
 ### Meditation
 
+Meditation was the first skill added to Lifestyle. It introduces a new way of reducing stress trough the meditation activity.
+
 ### Music
 
 ### Dancing
