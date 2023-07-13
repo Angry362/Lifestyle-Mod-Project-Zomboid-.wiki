@@ -5,7 +5,7 @@ Lifestyle adds new positive and negative traits to the game related to the featu
 ## List of Traits
 
 ### Positive Traits
-| | Trait Name  | Description | Cost | Effects | Introduced by |
+| Icon In-game | Trait Name  | Description | Cost | Effects | Introduced by |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ![](https://i.imgur.com/XVe9ilB.png) | Disciplined  | _"Disciplined individuals are diligent and focused, constantly striving to improve themselves. They possess great willpower and determination, making them formidable in combat and other challenging situations. They are the happiest when practicing Meditation and Martial Arts.They don't care much about eletronic entertainment and will get less xp from skill shows. They can handle being uncomfortable better than most. Conflicts with Out of Shape, Unift, Obese, Overweight and Couch Potato."_  | 8 | _Strength (1), Fitness (1), Nimble (1), Meditation (4); Better gains from meditation; less benefits from watching TV or radio._ | Lifestyle: Hobbies |
 | ![](https://i.imgur.com/nIEzPYT.png) | Party Animal  | _"The life of the party, always ready to hit the dance floor and keep the energy high. Conflicts with Killjoy and Deaf."_  | 3 | _Dancing(2); Better gains from dancing and makes less mistakes._ | Lifestyle: Hobbies (Disco Update) |
