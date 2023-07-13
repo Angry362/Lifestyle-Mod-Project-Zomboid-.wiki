@@ -1,6 +1,6 @@
 # Traits
 
-Lifestyle adds new positive and negative traits to the game related to the features added by the mod.
+[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) adds new positive and negative traits to the game related to the features added by the mod.
 
 ## List of Traits
 
