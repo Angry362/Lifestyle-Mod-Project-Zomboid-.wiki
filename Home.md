@@ -14,7 +14,7 @@
 
 > ## FEATURES
 >* [Skills](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Skills)
->* Traits
+>* [Traits](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Traits)
 >* Activities
 >* Items
 >* Tiles
