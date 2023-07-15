@@ -9,7 +9,7 @@ In this wiki you can find more information regarding the mod and it's features, 
 > ## INTRODUCTION
 >* [What is Lifestyle ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle)
 >* [Goals and Design Philosophy ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Goals-and-design-philosophy)
->* [Collaborators](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators)
+>* [Credits](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators)
 >* [Releases](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Releases)
 
 ***
