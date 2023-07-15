@@ -2,15 +2,15 @@
 
 ## Design Philosophy 
 
-Our approach to developing Lifestyle is governed by a few core principles which help us with a cohesive and clear direction for the mod, they are:
+Our approach to developing Lifestyle is governed by a few core principles which help us form a cohesive and clear direction for the mod, they are:
 
 * **Vanilla Feel**
 
-For every new feature we add, the intention is to try to keep it as close to a "vanilla feel" as possible. This means using vanilla items instead of creating new ones when possible, tying new mechanics into the vanilla systems and basically making the mod mix with the vanilla gameplay as much as possible, while still offering a new and distinguishable experience.
+For every new feature we add the intention is to try to keep it as close to a "vanilla feel" as possible. This means using vanilla items instead of creating new ones when possible, imitating the vanilla art style, not adding features that would contrast with the vanilla game too much, tying new mechanics into the vanilla systems and making the mod mix with the vanilla gameplay as much as possible, while still offering a new and interesting experience.
 
 * **Open Development**
 
-We want to keep the community updated whenever new information is available to be shared. We're also open to suggestions and ideas, implementing them as we see fit.
+We want to keep the community updated whenever new information is available to be shared. We're also open to suggestions and ideas, implementing them if we believe they fit the mod.
 
 * **Fun over Realism**
 
@@ -18,19 +18,19 @@ In the process of adding a new feature we consider it's impact on gameplay and o
 
 * **No paid requests**
 
-While we hold no opinion for or against commissioned work, Lifestyle does not and will never add or rework a feature in exchange for payment, nor will accept or prioritize suggestions based on donations. This mod is a passion project with zero profit in mind and is not for sale. We're currently not accepting donations, but this might change in the future in the form of an anonymous donation that offers nothing but our appreciation in return.
+While we hold no opinion for or against commissions, Lifestyle does not and will never add or rework a feature in exchange for payment, nor will we accept or prioritize suggestions based on donations. This mod is a passion project with zero profit in mind and we want to keep it like that. We're currently not accepting donations, but this might change in the future in the form of anonymous donations that only offers our appreciation for your support in return.
 
 * **Modularity and compatibility**
 
-With compatibility in mind we try to avoid making global changes or overriding vanilla files when possible. Features are added with compatibility in mind and we'll strive to fix any incompatibility caused by Lifestyle, but we're unlikely to spend time and effort patching incompatibilities caused by other mods as it can quickly devolve into a game of wack-a-mole. In the same vein, new features are added in a modular way, which allows them to be  easily expanded upon later either by ourselves or by the community.
+With compatibility in mind we try to avoid making global changes to the game or replacing vanilla code as much as possible. Features are added with compatibility in mind and we strive to guarantee that any incompatibility caused by Lifestyle is fixed, with the caveat that we're not obliged to fix incompatibilities caused by other mods as it can take time better spent developing the mod. In the same vein, new features are added in a modular way, which allows them to be  easily expanded upon later either by ourselves or by the community.
 
-* **No real world language**
+* **No real world voices**
 
-Whenever we add or rework a feature related to voices we avoid adding a real spoken language, resorting instead to a simlish-esque language of gibberish. This design serves three purposes, the first is to parody and pay homage the old sims games, the second is to keep the voices from becoming too repetitive with time and the third is to not alienate those that might not speak/understand whatever language that had been selected.
+Whenever we add or rework a feature related to voices, like expressions or singing, we avoid adding a real spoken language, resorting instead to grunts or simlish-esque gibberish. This design serves to parody and pay homage the old sims games, to keep the voices from becoming too repetitive with time and to not exclude those that might not speak/understand whatever language we had decided on using.
 
 * **No release dates**
 
-Most of us are not professional game designers and only do modding as a hobby and on our own free time when we're not working our actual jobs. As such the speed of development is dependant on the team availability and desire to mod. We like to keep to schedules, but we're not bound by them. Updates will be released when ready and not at a set date.
+We're not professional game designers and only do modding as a hobby on our limited free time. As such the speed of development is dependant on the team availability and desire to mod. We like to keep to internal schedules, but we're not bound by them. For this reason we won't announce release dates for updates or new mods. They will be released when ready and not at a set date.
 
 ***
 
