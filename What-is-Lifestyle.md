@@ -1,9 +1,9 @@
 ![](https://i.imgur.com/Kg6xoyf.png)
 # What is Lifestyle
 
-Lifestyle is a third party modification for Project Zomboid made by a small [team](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators) of dedicated modders and first released on March, 2023. It's a project born out of love and appreciation for both the aforementioned game and the old sims games nostalgia. Currently it can only be found in the steam workshop under the url: _https://steamcommunity.com/sharedfiles/filedetails/?id=2997342681_. This is the only real version of the mod, with the unique steam mod ID **2997342681**, any clones or re-uploads may be outdated and are not endorsed. **There are no other original or approved uploads of the mod**. Downloading it from any other sources is not endorsed nor advised.
+Lifestyle is a third party modification for Project Zomboid made by a small [team](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators) of dedicated modders and first released on March, 2023. It's a project born out of love and appreciation for both the aforementioned game and the old sims games nostalgia. Currently it can only be found in the steam workshop under the url: _https://steamcommunity.com/sharedfiles/filedetails/?id=2997342681_. This is the only released version of the mod, with the unique steam mod ID **2997342681**, modpacks or re-uploads may present an outdated version of the mod and are not endorsed. Likewise, we advise against downloading the mod from any other sites besides steam.
 
-It's also referred as "Angry's Lifestyle", where "Angry" is the mod's creator pseudonym. It servers as both a way to credit the creator and as a nod to the way some games used to credit their lead developers by adding their names to the title.
+Lifestyle is also referred as "Angry's Lifestyle", where "Angry" is the mod creator's pseudonym. It servers as both a way to credit the creator and as a nod to the way some games used to credit their lead developers by adding their names to the title.
 
 In it's first iteration the mod only featured a basic meditation mechanic. Over time it expanded into playable instruments in a updated titled MUSIC UPDATE. The mod continued development with work on a new update titled DISCO UPDATE, which is planned to be released at an undisclosed date in the near future.
 
