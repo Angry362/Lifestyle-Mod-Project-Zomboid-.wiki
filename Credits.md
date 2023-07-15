@@ -1,6 +1,6 @@
-# Collaborators 
+# Credits
 
-[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) was created and developed by Angry. The mod received and continues to receive the support of some wonderful and talented people. Here's their names, in no particular order:
+[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) was created by Angry. The mod received and continues to receive the support of some wonderful and talented people. Here's their names, in no particular order:
 ***
 ### Dhireal
 - for their friendship and amazing sound work for both the banjo and flute
