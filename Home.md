@@ -17,7 +17,7 @@ In this wiki you can find more information regarding the mod and it's features, 
 > ## FEATURES
 >* [Skills](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Skills)
 >* [Traits](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Traits)
->* Activities
+>* [New Interactions](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions)
 >* Items
 >* Tiles
 >* Addon Framework
@@ -28,11 +28,11 @@ In this wiki you can find more information regarding the mod and it's features, 
 >* Current state of development
 >* Screenshots and Video updates
 >* Plans and roadmap
->* How to help or send suggestions 
+>* How to help
 
 ***
 
-> ## SUPPORT
+> ## SUPPORT/CONTACT
 >* F.A.Q.
 >* Send a question/suggestion/idea
 >* Reporting bugs
