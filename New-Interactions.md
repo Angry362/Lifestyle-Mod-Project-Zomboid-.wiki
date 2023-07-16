@@ -9,7 +9,7 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 >* [Expressions](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#expressions-and-voices)
 >* [DJ Booth](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#dj-booth)
 >* [Disco Ball](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#disco-ball)
->*
+>* [Jukebox](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#jukebox)
 >* [Preferences](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#preferences-and-tastes)
 >* [Dance](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#dance)
 
