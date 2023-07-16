@@ -5,7 +5,13 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 ## List of interactions
 
 >* [Meditate](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#meditate)
->* Play Instruments
+>* [Play Musical Instruments](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#play-instruments)
+>* [Expressions](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#expressions-and-voices)
+>* [DJ Booth](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#dj-booth)
+>* [Disco Ball](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#disco-ball)
+>*
+>* [Preferences](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#preferences-and-tastes)
+>* [Dance](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#dance)
 
 ### Meditate
 
@@ -50,7 +56,7 @@ During meditation the character will perform one of several different meditation
 
 ### Disco Ball
 
-### Listen to Music
+### Jukebox
 
 ### Preferences and Tastes
 
