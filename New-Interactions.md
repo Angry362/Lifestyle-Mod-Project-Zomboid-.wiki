@@ -4,8 +4,8 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 
 ## List of interactions
 
-> Meditate
-> Play Instruments
+>* [Meditate](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#meditate)
+>* Play Instruments
 
 ### Meditate
 
