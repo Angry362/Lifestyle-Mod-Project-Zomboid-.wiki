@@ -59,27 +59,27 @@ The player can recover the strong mindfulness state by meditating before the min
 
 At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state.
 
-| Meditation Level | Mindfulness length (in game time)  | Effects | Disciplined |
-| ------------- | ------------- | ------------- | ------------- |
-| 0 | X | X | X |
-| 1 | X | X | X |
-| 2 | X | X | X |
-| 3 | 5m | X | No |
-| 3 | 10m | X | Yes |
-| 4 | 7m | X | No |
-| 4 | 14m | X | Yes |
-| 5 | 10m | X | No |
-| 5 | 20m | X | Yes |
-| 6 | 15m | X | No |
-| 6 | 30m | X | Yes |
-| 7 | 30m | X | No |
-| 7 | 60m | X | Yes |
-| 8 | 45m | X | No |
-| 8 | 90m | X | Yes |
-| 9 | 60m | X | No |
-| 9 | 120m | X | Yes |
-| 10 | 90m | X | No |
-| 10 | 180m | X | Yes |
+| Meditation Level | Mindfulness length (in game time) | Disciplined |
+| ------------- | ------------- | ------------- |
+| 0 | X | X |
+| 1 | X | X |
+| 2 | X | X |
+| 3 | 5 minutes | No |
+| 3 | 10 minutes | Yes |
+| 4 | 7 minutes | No |
+| 4 | 14 minutes | Yes |
+| 5 | 10 minutes | No |
+| 5 | 20 minutes | Yes |
+| 6 | 15 minutes | No |
+| 6 | 30 minutes | Yes |
+| 7 | 30 minutes | No |
+| 7 | 60 minutes | Yes |
+| 8 | 45 minutes | No |
+| 8 | 90 minutes | Yes |
+| 9 | 60 minutes | No |
+| 9 | 120 minutes | Yes |
+| 10 | 90 minutes | No |
+| 10 | 180 minutes | Yes |
 
 ### Play Instruments
 
