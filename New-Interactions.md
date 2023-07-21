@@ -19,6 +19,8 @@ Meditation is the practice of focused concentration, bringing yourself back to t
 
 Players can meditate with their characters by sitting on the floor and right clicking to bring the context menu. A new option will appear that allows them to meditate. Once meditation begins it can be disabled by any interactions such as moving or aiming, otherwise it will end automatically after a length of time determined by player skill level and traits. Meditation cannot start if the character is bored, showing the option in read letters instead and a message "Too bored to keep focus" will appear if the player hovers the cursor over the option.
 
+In addition the character cannot wear bags while meditating, but this changes upon reaching meditation level 3, allowing the character to meditate while wearing bags.
+
 ![A player selecting the option to meditate](https://i.imgur.com/0luRqhP.png)
 > _A player selecting the option to meditate_
 
@@ -59,6 +61,9 @@ The player can recover the strong mindfulness state by meditating before the min
 
 At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state.
 
+**Duration of the Mindfulness state:**
+>Note: each stage adds to the duration with the same amount of time. For example, at level 6 with no traits (15 minutes in-game) the Strong Mindfulness moodle will last for 15 minutes after which it reverts back to Mindfulness moodle lasting 15 minutes.
+
 | Meditation Level | Mindfulness length (in game time) | Disciplined |
 | ------------- | ------------- | ------------- |
 | 0 | X | X |
@@ -80,6 +85,22 @@ At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle whi
 | 9 | 120 minutes | Yes |
 | 10 | 90 minutes | No |
 | 10 | 180 minutes | Yes |
+
+**How long to reach each Mindfulness state and their effects:**
+| Moodle | Meditation level | Seconds needed to reach | Effects |
+| ------------- | ------------- | ------------- | ------------- |
+| Mindfulness | 3 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction_ |
+| Strong Mindfulness | 6 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction; Pain Reduction; Hunger Reduction_ |
+| Perfect Mindfulness | 10 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction; Pain Reduction; Hunger Reduction; Heal wounds faster; Reduce buildup stress from addictions_ |
+
+**Meditation gains and caps:**
+
+**Mood gains:**
+Used wisely meditation can be a great source of stress relief, but overusing it can lead to the opposite effect. Repeating meditation throughout the day leads to diminishing gains and an ever increasing amount of boredom, unhappiness and, specially at lower levels, neck pain. If you notice the bad effects worsening rapidly this is your character telling you he is done with meditation for the day.
+
+Each new level of meditation makes the benefits stronger and diminish slower, while lessening the bad effects and making them take longer to worsen.
+
+**XP gains:**
 
 ### Play Instruments
 
