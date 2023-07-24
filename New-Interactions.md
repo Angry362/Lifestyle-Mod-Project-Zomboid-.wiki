@@ -15,11 +15,13 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 
 ## Meditate
 
-Meditation is the practice of focused concentration, bringing yourself back to the moment over and over again. In-game it acts as a way to reduce a bit of stress and anxiety, but it's effects become wider and more impactful the more skilled the character is.
+### Description
 
-Players can meditate with their characters by sitting on the floor and right clicking to bring the context menu. A new option will appear that allows them to meditate. Once meditation begins it can be disabled by any interactions such as moving or aiming, otherwise it will end automatically after a length of time determined by player skill level and traits. Meditation cannot start if the character is bored, showing the option in read letters instead and a message "Too bored to keep focus" will appear if the player hovers the cursor over the option.
+Meditation is the practice of focused concentration, bringing yourself back to the moment over and over again. In-game it acts as **a way to reduce a bit of stress and anxiety**, but **it's effects become wider and more impactful the more skilled the character is**.
 
-In addition the character cannot wear bags while meditating, but this changes upon reaching meditation level 3, allowing the character to meditate while wearing bags.
+Players can meditate with their characters by sitting on the floor and right clicking to bring the context menu. A new option will appear that allows them to meditate. Once meditation begins it can be disabled by any interactions such as moving or aiming, otherwise it will end automatically after a length of time determined by player skill level and traits. **Meditation cannot start if the character is bored**, showing the option in read letters instead and a message "Too bored to keep focus" will appear if the player hovers the cursor over the option.
+
+In addition, upon reaching **meditation level 3** characters are able to **meditate while wearing bags**.
 
 ![A player selecting the option to meditate](https://i.imgur.com/0luRqhP.png)
 > _A player selecting the option to meditate_
@@ -27,7 +29,9 @@ In addition the character cannot wear bags while meditating, but this changes up
 ![A character unable to meditate due to boredom](https://i.imgur.com/0cUF9r6.png)
 > _A character unable to meditate due to boredom_
 
-During meditation the character will perform one of several different meditation poses based on their skill. At a low skill level the character can fall asleep and generally keeps a bad posture during the activity, leading to neck pain. As the character increases their skill they start using better poses, leading to better results and less risk of neck pain. Upon reaching the higher levels of meditation the character receives a small chance of levitating their bodies. Levitation is initially hard, but can be mastered at the final skill level of meditation.
+### Levitation
+
+During meditation the character will perform one of several different meditation poses based on their skill. At a low skill level the character can fall asleep and generally keeps a bad posture during the activity, leading to neck pain. As the character increases their skill they start using better poses, leading to better results and less risk of neck pain. **Upon reaching the higher levels of meditation the character receives a small chance of levitating their bodies**. Levitation is initially hard, but can be mastered at the final skill level of meditation.
 
 ![A low skill character trying to keep focus](https://i.imgur.com/7AvGrKI.png)
 > _A low skill character trying to keep focus_
@@ -104,7 +108,7 @@ At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle whi
 **Mood gains:**
 Used wisely meditation can be a great source of stress relief, but overusing it can lead to the opposite effect. Repeating meditation throughout the day leads to diminishing gains and an ever increasing amount of boredom, unhappiness and, specially at lower levels, neck pain. If you notice the bad effects worsening rapidly this is your character telling you he is done with meditation for the day.
 
-Each new level of meditation makes the benefits stronger and diminish slower, while lessening the bad effects and making them take longer to worsen.
+Each new level of meditation makes the benefits both stronger and lose effectiveness slower, while lessening the bad effects and making them take longer to worsen.
 
 **XP gains:**
 
