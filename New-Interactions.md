@@ -1,8 +1,8 @@
-### New Interactions
+# New Interactions
 
 Lifestyle adds a plethora of new interactions to the game with the goal of expanding on the simulation of life, creating new ways for players to interact with their characters, the environment and other players.
 
-## List of interactions
+# List of interactions
 
 >* [Meditate](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#meditate)
 >* [Play Musical Instruments](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#play-instruments)
@@ -13,7 +13,7 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 >* [Preferences](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#preferences-and-tastes)
 >* [Dance](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/New-Interactions#dance)
 
-### Meditate
+## Meditate
 
 Meditation is the practice of focused concentration, bringing yourself back to the moment over and over again. In-game it acts as a way to reduce a bit of stress and anxiety, but it's effects become wider and more impactful the more skilled the character is.
 
@@ -50,18 +50,24 @@ During meditation the character will perform one of several different meditation
 ![A master level character during a clear mindfulness state](https://i.imgur.com/d1CblHN.png)
 > _A master level character levitating_
 
-**Mindfulness**
+### ![](https://i.imgur.com/9W5g03B.png) **| Mindfulness**
 >_Your mind is clear..._
 
 Beginning at level 3 meditation, characters are granted a _Mindfulness_ moodle after a brief period of sustained meditation. During this state characters become less prone to panic and receive a small but continuous reduction to anxiety. At first this state takes only a few in-game minutes to wear off, but the duration increases with the character's meditation level. Disciplined characters take less time to get into the mindfulness state and it takes twice as long for the effects to wear off. The benefits from mindfulness begin as soon as the moodle appears while the duration timer only starts running after the player stops meditating. Repeating meditation won't extend or reset the duration of the moodle, but can lead to the next state if the character has enough skill. If Mindfulness is lost, it can be regained by practicing meditation again.
+
+### ![](https://i.imgur.com/68LvNee.png) **| Strong Mindfulness**
+>_Abandon pain and hunger..._
 
 At level 6 meditation the _Strong Mindfulness_ moodle is unlocked. To reach this new state, the character has to first achieve the Mindfulness state and then keep meditating to achieve the new state. The easiest way to reach Strong Mindfulness is to do it in a single uninterrupted meditation session, as otherwise it might be difficult to reach it before the Mindfulness duration runs out. As a stronger version of the moodle, it grants all the benefits from Mindfulness plus new benefits like pain and hunger reduction. It's important to note that the moodle will not give your character weight, but will prevent them from suffering the negative effects of the hunger moodle. When the duration of the Strong Mindfulness moodle ends, it downgrades back to the previous stage.
 
 The player can recover the strong mindfulness state by meditating before the mindfulness state ends, however this is not a guaranteed strategy, specially for lower level characters, as there may not be enough time to recover the strong mindfulness state before the mindfulness state ends, in this case regaining the mindfulness state will allow the character to get to the strong mindfulness state again without worrying about the duration time if they can do it in the same uninterrupted meditation session. Repeating meditation while already at the strong mindfulness state or it's previous stage will not extend or reset their duration.
 
+### ![](https://i.imgur.com/VRZcJhb.png) **| Perfect Mindfulness**
+>_Your eyes are truly open..._
+
 At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state.
 
-**Duration of the Mindfulness state:**
+### **Duration of the Mindfulness state:**
 >Note: each stage adds to the duration with the same amount of time. For example, at level 6 with no traits (15 minutes in-game) the Strong Mindfulness moodle will last for 15 minutes after which it reverts back to Mindfulness moodle lasting 15 minutes.
 
 | Meditation Level | Mindfulness length (in game time) | Disciplined |
@@ -86,14 +92,14 @@ At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle whi
 | 10 | 90 minutes | No |
 | 10 | 180 minutes | Yes |
 
-**How long to reach each Mindfulness state and their effects:**
+### **How long to reach each Mindfulness state and their effects:**
 | Moodle | Meditation level | Seconds needed to reach | Effects |
 | ------------- | ------------- | ------------- | ------------- |
 | Mindfulness | 3 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction_ |
 | Strong Mindfulness | 6 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction; Pain Reduction; Hunger Reduction_ |
 | Perfect Mindfulness | 10 | Roughly Xs; Xs if disciplined | _Stress Reduction; Panic Reduction; Pain Reduction; Hunger Reduction; Heal wounds faster; Reduce buildup stress from addictions_ |
 
-**Meditation gains and caps:**
+### **Meditation gains and caps:**
 
 **Mood gains:**
 Used wisely meditation can be a great source of stress relief, but overusing it can lead to the opposite effect. Repeating meditation throughout the day leads to diminishing gains and an ever increasing amount of boredom, unhappiness and, specially at lower levels, neck pain. If you notice the bad effects worsening rapidly this is your character telling you he is done with meditation for the day.
@@ -102,16 +108,16 @@ Each new level of meditation makes the benefits stronger and diminish slower, wh
 
 **XP gains:**
 
-### Play Instruments
+## Play Instruments
 
-### Expressions and Voices
+## Expressions and Voices
 
-### DJ Booth
+## DJ Booth
 
-### Disco Ball
+## Disco Ball
 
-### Jukebox
+## Jukebox
 
-### Preferences and Tastes
+## Preferences and Tastes
 
-### Dance
+## Dance
