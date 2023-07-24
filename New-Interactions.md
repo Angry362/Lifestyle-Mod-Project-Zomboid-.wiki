@@ -57,7 +57,7 @@ During meditation the character will perform one of several different meditation
 ### ![](https://i.imgur.com/9W5g03B.png) **| Mindfulness**
 >_Your mind is clear..._
 
-Beginning at level 3 meditation, characters are granted a _Mindfulness_ moodle after a brief period of sustained meditation. During this state characters become less prone to panic and receive a small but continuous reduction to anxiety. At first this state takes only a few in-game minutes to wear off, but the duration increases with the character's meditation level. Disciplined characters take less time to get into the mindfulness state and it takes twice as long for the effects to wear off. The benefits from mindfulness begin as soon as the moodle appears while the duration timer only starts running after the player stops meditating. Repeating meditation won't extend or reset the duration of the moodle, but can lead to the next state if the character has enough skill. If Mindfulness is lost, it can be regained by practicing meditation again.
+Beginning at **level 3 meditation**, characters are granted a _Mindfulness_ moodle after a brief period of sustained meditation. During this state **characters become less prone to panic and receive a small but continuous reduction to anxiety**. At first this state takes only a few in-game minutes to wear off, but the duration increases with the character's meditation level. Disciplined characters take less time to get into the mindfulness state and it takes twice as long for the effects to wear off. The benefits from mindfulness begin as soon as the moodle appears while the duration timer only starts running after the player stops meditating. Repeating meditation won't extend or reset the duration of the moodle, but can lead to the next state if the character has enough skill. If Mindfulness is lost, it can be regained by practicing meditation again.
 
 ### ![](https://i.imgur.com/68LvNee.png) **| Strong Mindfulness**
 >_Abandon pain and hunger..._
@@ -69,7 +69,7 @@ The player can recover the strong mindfulness state by meditating before the min
 ### ![](https://i.imgur.com/VRZcJhb.png) **| Perfect Mindfulness**
 >_Your eyes are truly open..._
 
-At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state.
+At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state. The healing factor helps with overall health, it speeds up the healing process and slow down the health loss, but won't make your character invincible nor will it treat wounds by itself, still requiring bandages and other medical equipment.
 
 ### **Duration of the Mindfulness state:**
 >Note: each stage adds to the duration with the same amount of time. For example, at level 6 with no traits (15 minutes in-game) the Strong Mindfulness moodle will last for 15 minutes after which it reverts back to Mindfulness moodle lasting 15 minutes.
