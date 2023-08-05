@@ -15,8 +15,6 @@ Lifestyle adds a plethora of new interactions to the game with the goal of expan
 
 ## Meditation
 
-### Description
-
 Meditation is the practice of focused concentration, bringing yourself back to the moment over and over again. In-game it acts as **a way to reduce a bit of stress and anxiety**, but **it's effects become wider and more impactful the more skilled the character is**.
 
 [Click for more details...](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation)
