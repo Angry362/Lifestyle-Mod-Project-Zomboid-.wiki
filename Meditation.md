@@ -57,29 +57,22 @@ The player can recover the strong mindfulness state by meditating before the min
 At level 10 meditation the player can reach the _Perfect Mindfulness_ moodle which makes their characters impervious to panic, stress, helps heal wounds faster and can even get rid of the build-up stress from addictions. This state can only be reached once a day and after a long period of sustained meditation after reaching the strong mindfulness state. The healing factor helps with overall health, it speeds up the healing process and slow down the health loss, but won't make your character invincible nor will it treat wounds by itself, still requiring bandages and other medical equipment.
 
 ### **Duration of the Mindfulness state:**
->Note: each stage adds to the duration with the same amount of time. For example, at level 6 with no traits (15 minutes in-game) the Strong Mindfulness moodle will last for 15 minutes after which it reverts back to Mindfulness moodle lasting 15 minutes.
+The time it takes for the mindfulness state to end after the player stops meditating.
+>Note: each stage doubles the total duration. For example, at level 6 with no traits (15 minutes in-game) the Strong Mindfulness moodle will last for 15 minutes after which it reverts back to Mindfulness moodle lasting 15 minutes.
 
-| Meditation Level | Mindfulness length (in game time) | Disciplined |
+| Meditation Level | Duration (in-game minutes) | With Disciplined Trait |
 | ------------- | ------------- | ------------- |
 | 0 | X | X |
 | 1 | X | X |
 | 2 | X | X |
-| 3 | 5 minutes | No |
-| 3 | 10 minutes | Yes |
-| 4 | 7 minutes | No |
-| 4 | 14 minutes | Yes |
-| 5 | 10 minutes | No |
-| 5 | 20 minutes | Yes |
-| 6 | 15 minutes | No |
-| 6 | 30 minutes | Yes |
-| 7 | 30 minutes | No |
-| 7 | 60 minutes | Yes |
-| 8 | 45 minutes | No |
-| 8 | 90 minutes | Yes |
-| 9 | 60 minutes | No |
-| 9 | 120 minutes | Yes |
-| 10 | 90 minutes | No |
-| 10 | 180 minutes | Yes |
+| 3 | 10m | 20m (Disciplined) |
+| 4 | 14m | 28m (Disciplined) |
+| 5 | 20m | 40m (Disciplined) |
+| 6 | 30m | 60m (Disciplined) |
+| 7 | 60m | 90m (Disciplined) |
+| 8 | 90m | 120m (Disciplined) |
+| 9 | 120m | 180m (Disciplined) |
+| 10 | 180m | 260m (Disciplined) |
 
 ### **How long to reach each Mindfulness state and their effects:**
 | Moodle | Meditation level | Seconds needed to reach | Effects |
