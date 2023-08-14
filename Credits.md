@@ -3,7 +3,7 @@
 [Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) is a work of love and a hobby worked on by a small team of wonderful and talented volunteers that share the mod's idea and support it trough whatever means they can.
 
 ***
-##  Lifestyle: Hobbies (Disco Update)
+## Lifestyle: Hobbies (Disco Update)
 ***
 ### Angry
 - Creator and director
