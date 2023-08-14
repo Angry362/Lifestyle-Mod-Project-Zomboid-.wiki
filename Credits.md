@@ -24,7 +24,7 @@
 - for their work on the Polish Translation
 
 ***
-##Lifestyle: Hobbies (Music Update)
+## Lifestyle: Hobbies (Music Update)
 ### Angry
 - Creator and director
 ### Dhireal
@@ -45,7 +45,7 @@
 - for their work on the Polish Translation
 
 ***
-##Lifestyle (Legacy version)
+## Lifestyle (Legacy version)
 ### Angry
 - Creator and director
 ### Dhireal
