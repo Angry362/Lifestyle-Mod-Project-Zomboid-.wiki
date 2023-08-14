@@ -1,15 +1,21 @@
 # Credits
 
-[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) was created by Angry. The mod received and continues to receive the support of some wonderful and talented people. Here's their names, in no particular order:
+[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) is a work of love and a hobby worked on by a small team of wonderful and talented volunteers that share the mod's idea and support it trough whatever means they can.
+
 ***
-### Dhireal
-- for their friendship and amazing sound work for both the banjo and flute
+##Lifestyle: Hobbies (Disco Update)
 ***
-### Ross
-- for their good counsel and faith
+### Angry
+- Creator and director
 ***
 ### CristoElMago
 - for their great suggestions regarding the meditation activity 
+***
+### Ruby
+- for their kind support and work on the Russian translation 
+***
+### TW_Billy
+- for their work on the Chinese Translation 
 ***
 ### Gabester
 - for their support and beautiful design of the DJ Booth (with the help of melo's_tiles)
@@ -17,14 +23,36 @@
 ### Samu o Leao
 - for their companionship and countless testing sessions
 ***
-### Ruby
-- for their kind support and Russian translation 
+### Steelixian
+- for their help with testing multiplayer features
 ***
 ### DR Nitropic
 - for their work on the Spanish Translation 
 ***
-### Steelixian
-- for their help with testing multiplayer features
+### DOM1NO
+- for their work on the Polish Translation
+***
+
+***
+##Lifestyle: Hobbies (Music Update)
+***
+### Angry
+- Creator and director
+***
+### Dhireal
+- for their friendship and amazing sound work for both the banjo and flute
+***
+### Ross
+- for their good counsel and faith
+***
+### Samu o Leao
+- for their companionship and countless testing sessions
+***
+### Ruby
+- for their kind support and work on the Russian translation 
+***
+### DR Nitropic
+- for their work on the Spanish Translation 
 ***
 ### Lore11
 - for their work on the Italian Translation
@@ -35,6 +63,20 @@
 ### DOM1NO
 - for their work on the Polish Translation
 ***
+
+***
+##Lifestyle (Legacy version)
+***
+### Angry
+- Creator and director
+***
+### Dhireal
+- for their friendship and amazing sound work for both the banjo and flute
+***
+### Samu o Leao
+- for their companionship and countless testing sessions
+***
+
 ### Special thanks / Honorable Mentions
 - Dane
 - AgentCayde
