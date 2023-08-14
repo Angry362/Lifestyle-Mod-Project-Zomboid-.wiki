@@ -92,3 +92,5 @@ Each new level of meditation makes the benefits stronger and stay effective for 
 **XP gains:**
 
 XP is calculated in a very similar manner to mood gains as in overusing the activity or trying to grind for xp will lead to diminishing gains until your character is barely getting any xp. However you won't harvest the best xp gains if you only meditate a little throughout the day, this "hidden" mechanic gives players double the normal xp gain after meditating for a while, this can be noticed by looking for a "^XP+" appearing above your character instead of the usual "^XP" without the + sign. This only happens after some time has been spent meditating that day so beware as it can come with the drawback of worsening your character's overall mood if they're not very skilled.
+
+[Return to the top.](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation#meditation)
