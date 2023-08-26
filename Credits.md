@@ -1,57 +1,55 @@
 # Credits
 
-[Lifestyle](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle) is a work of love and a hobby worked on by a small team of wonderful and talented volunteers that share the mod's idea and support it trough whatever means they can.
-
 ***
 ## Lifestyle: Hobbies (Disco Update):
 ### Angry
-- Creator and director
+> Development lead, programming, animation, sound editing, tiles and items design, art and portuguese localization.
 ### CristoElMago
-- for their great suggestions regarding the meditation activity 
+> Ideas and suggestions for the meditation activity rebalance.
 ### Ruby
-- for their kind support and work on the Russian translation 
+> Playtesting and russian localization.
 ### TW_Billy
-- for their work on the Chinese Translation 
-### Gabester
-- for their support and beautiful design of the DJ Booth (with the help of melo's_tiles)
+> Chinese localization.
+### Gabester & Melo's_tiles
+> DJ Booth tile art.
 ### Samu o Leao
-- for their companionship and countless testing sessions
+> Playtesting.
 ### Steelixian
-- for their help with testing multiplayer features
+> Playtesting.
 ### DR Nitropic
-- for their work on the Spanish Translation 
+> Spanish localization.
 ### DOM1NO
-- for their work on the Polish Translation
+> Polish localization.
 
 ***
 ## Lifestyle: Hobbies (Music Update)
 ### Angry
-- Creator and director
+> Development lead, programming, animation, sound editing, art and portuguese localization.
 ### Dhireal
-- for their friendship and amazing sound work for both the banjo and flute
+> Playtesting and sound editing.
 ### Ross
-- for their good counsel and faith
+> Playtesting.
 ### Samu o Leao
-- for their companionship and countless testing sessions
+> Playtesting.
 ### Ruby
-- for their kind support and work on the Russian translation 
+> Russian localization.
 ### DR Nitropic
-- for their work on the Spanish Translation 
+> Spanish localization.
 ### Lore11
-- for their work on the Italian Translation
+> Italian localization.
 ### TW_Billy
-- for their work on the Chinese Translation 
+> Chinese localization.
 ### DOM1NO
-- for their work on the Polish Translation
+> Polish Translation.
 
 ***
 ## Lifestyle (Legacy version)
 ### Angry
-- Creator and director
+> Creator, development lead, programming, animation, sound editing, art and portuguese localization.
 ### Dhireal
-- for their friendship and amazing sound work for both the banjo and flute
+> Playtesting.
 ### Samu o Leao
-- for their companionship and countless testing sessions
+> Playtesting.
 
 ***
 ### Special thanks / Honorable Mentions
