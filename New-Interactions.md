@@ -29,9 +29,9 @@ In order to give each character a bit more of personality some interactions have
 
 Voices were a mechanic first introduced in the Music update and are used in some of the new interactions and expressions. Each time a new character is created they are randomly assigned a different voice, so in a small group two characters are unlikely to sound the same.
 
-## DJ Booth
+## DJing
 
-The DJ Booth is a new functional multi-part tile introduced in the Disco Update. It can be used by any character to play electronic music, but having a high music skill allows the player to access a multitude of new mechanics, tools and more music. DJs can use the mixing table to add sounds, effects and loops to any music. They can change the music, the pace and even record their own loops live to better entertain their audience.
+Djing is the 3rd new activity introduced by Lifestyle: Hobbies. It requires the DJ Booth, which is a new functional multi-part tile introduced in the Disco Update. It can be used by any character to play electronic music, but having a high music skill allows the player to access a multitude of new mechanics, tools and more music. DJs can use the mixing table to add sounds, effects and loops to any music. They can change the music, the pace and even record their own loops live to better entertain their audience.
 
 ## Disco Ball
 
@@ -43,4 +43,8 @@ The Disco Update brings new and interesting functionalities to the previously fu
 
 ## Preferences and Tastes
 
+First introduced in the Disco Update, preferences and tastes are part of a new mechanic developed with the goal of giving more personality to your digital avatar. Upon creation characters are randomly given likes and dislikes over certain topics which determine their behavior and enjoyment over related situations or activities. As of version 0.2.0 (Disco Update) the preferences and tastes mechanic is presented trough hidden traits and only covers the topic of music taste. The goal is to eventually change the presentation method, giving it it's own tab in the character info panel and increase the range of topics covered by the mechanic.
+
 ## Dancing
+
+The 4th new activity introduced by Lifestyle: Hobbies, dancing can be an effective way of letting your character decompress after a long day of surviving apocalypse. Trough leveling up the new dancing skill your character can learn new moves and make fewer mistakes. Dancing requires having a jukebox playing a song or having someone at the DJ Booth. The dance moves are chosen dynamically and change based on the genre of music playing.
