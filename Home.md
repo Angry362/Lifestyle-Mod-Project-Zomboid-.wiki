@@ -1,6 +1,6 @@
 # Welcome to Lifestyle's wiki page!
 
-![](https://i.imgur.com/MrHPyUA.png)
+![](https://i.imgur.com/1TUurEN.png)
 
 In this wiki you can find more information regarding the mod and it's features, as well as how to send bug reports and how to contact us. This page is constantly being worked on and updated, so it's possible that some topics may be missing or are outdated.
 
