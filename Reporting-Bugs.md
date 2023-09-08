@@ -8,4 +8,4 @@
 
 **3. Steps to reproduce the bug**
 
-**4. Attach the console.txt file located in Users\USERNAME\Zomboid\**
+**4. Attach the console.txt file located in Users\USERNAME\Zomboid\ **
