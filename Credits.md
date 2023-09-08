@@ -4,6 +4,8 @@
 ## Lifestyle: Hobbies (Disco Update):
 ### Angry
 > Development lead, programming, animation, sound editing, tiles and items design, art and portuguese localization.
+### Dhireal
+> Playtesting.
 ### CristoElMago
 > Ideas and suggestions for the meditation activity rebalance.
 ### Ruby
@@ -52,12 +54,15 @@
 > Playtesting.
 
 ***
-### Special thanks / Honorable Mentions
-- Dane
+### Special thanks
 - AgentCayde
 - Ptd007
 - TheLeviathan
 - SammiBlu
 - Naelys
+- Dane
 - Buffy
 - Zlobenia
+- Kurson
+- Elyon
+- DotD community
