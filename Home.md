@@ -37,4 +37,4 @@ In this wiki you can find more information regarding the mod and it's features, 
 > ## SUPPORT/CONTACT
 >* F.A.Q.
 >* Send a question/suggestion/idea
->* Reporting bugs
+>* [Reporting Bugs](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Reporting-Bugs)
