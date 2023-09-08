@@ -1,4 +1,4 @@
-### Reporting Bugs
+# Reporting Bugs
 
 ## To report a bug please follow this format:
 
