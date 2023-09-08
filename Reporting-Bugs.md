@@ -8,6 +8,8 @@
 
 **3. Steps to reproduce the bug**
 
-**4. Attach the console.txt file located in** Users\USERNAME\Zomboid\
+**4. Any additional information**
+
+**5. Attach the console.txt file located in** Users\USERNAME\Zomboid\
 
 Open a [new issue](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/issues) using the format above.
