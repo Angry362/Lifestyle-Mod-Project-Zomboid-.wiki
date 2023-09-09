@@ -12,4 +12,4 @@
 
 **5. Attach the console.txt file located in** Users\USERNAME\Zomboid\
 
-Open a [new issue](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/issues) using the format above.
+Open a [new issue](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/issues/new) using the format above.
