@@ -3,24 +3,20 @@
 ***
 ## Lifestyle: Hobbies (Disco Update):
 ### Angry
-> Development lead, programming, animation, sound editing, tiles and items design, art and portuguese localization.
+> Development lead, programming, animation, sound editing, tiles and items design, art and brazilian portuguese localization.
 ### Dhireal
 > Playtesting.
 ### CristoElMago
 > Ideas and suggestions for the meditation activity rebalance.
 ### Ruby
 > Playtesting and russian localization.
-### TW_Billy
-> Chinese localization.
 ### Gabester & Melo's_tiles
 > DJ Booth tile art.
 ### Samu o Leao
 > Playtesting.
 ### Steelixian
 > Playtesting.
-### DR Nitropic
-> Spanish localization.
-### DOM1NO
+### Kurson
 > Polish localization.
 
 ***
@@ -63,6 +59,5 @@
 - Dane
 - Buffy
 - Zlobenia
-- Kurson
 - Elyon
 - DotD community
