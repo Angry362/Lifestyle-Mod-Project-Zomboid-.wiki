@@ -26,6 +26,10 @@ Check out the collection in the steam workshop page, it has tutorials for instru
 `A:
 No, every new update adds content to the original mod. Sometimes we also make smaller additions in the form of a new mod (like the playable harmonica), but major updates are always a part of the main mod.`
 ***
+### Q. Do I need to hunt for vinyls to add to my jukebox?
+`A:
+Not at all, the jukebox comes with all the music already pre-installed and will automatically add any new music from addons you add to your game. You don't have to worry about having your loot tables bloated with the same repeated songs everywhere in your game.`
+***
 ### Q. How to play instruments?
 `A: 
 For playing instruments, you have 3 different ways:
