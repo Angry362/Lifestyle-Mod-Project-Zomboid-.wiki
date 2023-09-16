@@ -20,7 +20,7 @@ The server is using a mod that interferes with vanilla item animations like fanc
 ***
 ### Q. I don't see errors but why can't I interact with anything from the new update in singleplayer or why am I getting duplicated lifestyle skills in servers?
 `A:
-It's caused by having a modpack or reuploaded version of lifestyle using the same mod ID. Make sure there were no reuploads or modpacks previously installed in your pc as that would interfere with the mod and cause all sorts of issues. It doesn't matter if the reupload/modpack is enabled or not (the game loads everything during boot), you have to clean your mods folder`
+It's caused by having a modpack or reuploaded version of lifestyle using the same mod ID. Make sure there were no reuploads or modpacks previously installed in your pc as that would interfere with the mod and cause all sorts of issues. It doesn't matter if the reupload/modpack is enabled or not (the game loads everything during boot), you have to clean your mods folder and unsubscribe from the reupload/modpack`
 ***
 ### Q. How can I add new songs?
 `A:
