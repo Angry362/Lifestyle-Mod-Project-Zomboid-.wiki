@@ -7,9 +7,12 @@ Below you can find the most asked questions we get about Lifestyle:
 `A:
 Yes, it can be safely added to existing saves`
 ***
-### Q. Why can't I hear anything when I play instruments?
+### Q. Whenever I try an action I try like meditation or playing a song the character starts and ends it instantly, what is happening?
+`A: You're likely in debug or admin mode with instant/fast actions enabled. If not, please send a report to us with your logs.`
+***
+### Q. Why can't I hear anything when I try playing instruments or djing?
 `A:
-Sounds emitted by the player are muted when they enter invisible mode, make sure it's disabled (it auto-enables when you enter as admin)`
+Sounds emitted by the player are muted when they enter invisible mode, make sure it's disabled (it auto-enables when you set your access level to admin)`
 ***
 ### Q. Why do I see other players holding their instruments in weird positions, but my character is fine?
 `A:
@@ -24,16 +27,27 @@ Check out the collection in the steam workshop page, it has tutorials for instru
 No, every new update adds content to the original mod. Sometimes we also make smaller additions in the form of a new mod (like the playable harmonica), but major updates are always a part of the main mod.`
 ***
 ### Q. How to play instruments?
-`A: For playing instruments, you have 3 different ways:
+`A: 
+For playing instruments, you have 3 different ways:
 1 - When in your inventory, right click and it will bring all the options to play;
 2 - When the instrument is attached in your hotbar, you can right click directly on the icon in the hotbar;
 3 - When equipped, right click anywhere on the ground (this 3rd alternative will only bring the option to play random as to not clutter the menu)`
 ***
 ### Q. How to start dancing? I don't see the option.
-`A: For dancing, a new option will show up when you right click on the ground whenever you're near an active jukebox or dj booth, make sure you're not holding any weapons.`
+`A: 
+For dancing, a new option will show up when you right click on the ground whenever you're near an active jukebox or dj booth, make sure you're not holding any weapons.`
 ***
+### Q. How to get the DJ Booth and Disco Ball?
+`A:
+Both can be found in the electrical category of the crafting window after learning the recipes from the magazine "HomeStyle: DISCO Special Edition"`
+***
+### Q. How to play in a band?
 `A:
 Every band member needs to have at least level 4 music to see the group perform option. Then select the song you want to play together. You don't need to select the song at the same time, you just have to be around each other. When everyone is ready, hold X and the performance will start`
+***
+### Q. What is the embarrassed moodle and how do I make it go away?
+`A:
+The embarrassed moodle represents your character feeling ashamed after failing a hobby. It serves an important role in combating grind and giving more life and flavor to a character's actions and reactions. To avoid failing level up your character past level 6 of the skill you're developing (you can still fail due to other circumstances, but not due to a lack of skill anymore). During normal gameplay the embarrassed moodle will go away on it's own given a few seconds or minutes depending on how much embarrassed you are.`
 ***
 ### Q. Are there any future plans?
 `A:
