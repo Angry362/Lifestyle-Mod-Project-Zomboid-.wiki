@@ -5,7 +5,7 @@ Below you can find the most asked questions we get about Lifestyle:
 
 ### Q. Can it be added mid-game?
 `A:
-Yes, it can be safely added to existing saves`
+Yes, it can be safely added to existing saves. This is also true for servers`
 ***
 ### Q. Whenever I try an action I try like meditation or playing a song the character starts and ends it instantly, what is happening?
 `A: You're likely in debug or admin mode with instant/fast actions enabled. If not, please send a report to us with your logs.`
@@ -48,6 +48,14 @@ Every band member needs to have at least level 4 music to see the group perform 
 ### Q. What is the embarrassed moodle and how do I make it go away?
 `A:
 The embarrassed moodle represents your character feeling ashamed after failing a hobby. It serves an important role in combating grind and giving more life and flavor to a character's actions and reactions. To avoid failing level up your character past level 6 of the skill you're developing (you can still fail due to other circumstances, but not due to a lack of skill anymore). During normal gameplay the embarrassed moodle will go away on it's own given a few seconds or minutes depending on how much embarrassed you are.`
+***
+### Q. My character doesn't like a musical genre that I want to listen to, am I screwed?
+`A:
+Not at all, your character does enjoy listening to all genres, a preference only makes them enjoy a particular style more than the others, while a dislike only makes them enjoy a genre slightly less (not a negative impact). The bad music moodle will only affect your character negatively if they have the tone deaf trait, but you still get light red moodle even if you aren't tone deaf because they will enjoy a disliked genre way less than any other genre. However you shouldn't be worried to play it if you enjoy it, it won't harm your character. If you aren't getting red boredom/stress/unhappiness ^ warnings then your character is fine.`
+***
+### Q. Can I change my character's preferences?
+`A:
+Currently in update 0.2.0b (DISCO patch #2) preferences are always chosen automatically, but we plan to eventually add a way to customize your preferences in the character creation menu`
 ***
 ### Q. Are there any future plans?
 `A:
