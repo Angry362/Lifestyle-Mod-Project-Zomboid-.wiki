@@ -8,7 +8,7 @@ Below you can find the most asked questions we get about Lifestyle:
 Yes, it can be safely added to existing saves. This is also true for servers`
 ***
 ### Q. Whenever I try an action I try like meditation or playing a song the character starts and ends it instantly, what is happening?
-`A: You're likely in debug or admin mode with instant/fast actions enabled. If not, please send a report to us with your logs.`
+`A: You're likely in debug or admin mode with instant/fast actions enabled. Some mods that accelerate actions are known to cause this as well. If neither is the case, please send a report to us with your logs.`
 ***
 ### Q. Why can't I hear anything when I try playing instruments or djing?
 `A:
@@ -17,6 +17,10 @@ Sounds emitted by the player are muted when they enter invisible mode, make sure
 ### Q. Why do I see other players holding their instruments in weird positions, but my character is fine?
 `A:
 The server is using a mod that interferes with vanilla item animations like fancy handwork. Unfortunately the only solution is to remove it`
+***
+### Q. I don't see errors but why can't I interact with anything from the new update in singleplayer or why am I getting duplicated lifestyle skills in servers?
+`A:
+It's caused by having a modpack or reuploaded version of lifestyle using the same mod ID. Make sure there were no reuploads or modpacks previously installed in your pc as that would interfere with the mod and cause all sorts of issues. It doesn't matter if the reupload/modpack is enabled or not (the game loads everything during boot), you have to clean your mods folder`
 ***
 ### Q. How can I add new songs?
 `A:
@@ -36,6 +40,10 @@ For playing instruments, you have 3 different ways:
 1 - When in your inventory, right click and it will bring all the options to play;
 2 - When the instrument is attached in your hotbar, you can right click directly on the icon in the hotbar;
 3 - When equipped, right click anywhere on the ground (this 3rd alternative will only bring the option to play random as to not clutter the menu)`
+***
+### Q. What is the sound range of instruments?
+`A:
+All ranges are specified in the scripts folder, but almost all instruments go from 10 (area where you hear it at the normal volume) to 100 (where you can barely hear it), beyond this you won't hear instruments from other players. This range is only for players, zombie attraction range is much smaller - only 30 squares when outside and 10 squares if you're playing indoors`
 ***
 ### Q. How to start dancing? I don't see the option.
 `A: 
