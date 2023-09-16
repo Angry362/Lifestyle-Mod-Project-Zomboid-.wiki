@@ -30,7 +30,7 @@ No, every new update adds content to the original mod. Sometimes we also make sm
 3 - When equipped, right click anywhere on the ground (this 3rd alternative will only bring the option to play random as to not clutter the menu)`
 ***
 ### Q. How to start dancing? I don't see the option.
-`A: For dancing, a new option will show up whenever you're near an active jukebox or dj booth, make sure you're not holding any weapons.`
+`A: For dancing, a new option will show up when you right click on the ground whenever you're near an active jukebox or dj booth, make sure you're not holding any weapons.`
 ***
 `A:
 Every band member needs to have at least level 4 music to see the group perform option. Then select the song you want to play together. You don't need to select the song at the same time, you just have to be around each other. When everyone is ready, hold X and the performance will start`
