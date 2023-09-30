@@ -1,7 +1,7 @@
 # Credits
 
 ***
-## Lifestyle: Hobbies 0.3 (Home Living Update):
+## Lifestyle: Hobbies 0.3 (Home Livin' Update):
 ### Angry
 > Development lead, programming, animation, sound editing, tiles and items design, art and brazilian portuguese localization.
 ### UmaArtistaSemRosto
