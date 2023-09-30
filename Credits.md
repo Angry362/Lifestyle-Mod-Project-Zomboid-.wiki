@@ -1,7 +1,16 @@
 # Credits
 
 ***
-## Lifestyle: Hobbies (Disco Update):
+## Lifestyle: Hobbies 0.3 (Home Living Update):
+### Angry
+> Development lead, programming, animation, sound editing, tiles and items design, art and brazilian portuguese localization.
+### UmaArtistaSemRosto
+> Moodle and tiles art.
+### Xianah
+> French localization.
+
+***
+## Lifestyle: Hobbies 0.2 (Disco Update):
 ### Angry
 > Development lead, programming, animation, sound editing, tiles and items design, art and brazilian portuguese localization.
 ### Dhireal
@@ -20,7 +29,7 @@
 > Polish localization.
 
 ***
-## Lifestyle: Hobbies (Music Update)
+## Lifestyle: Hobbies 0.1 (Music Update)
 ### Angry
 > Development lead, programming, animation, sound editing, art and portuguese localization.
 ### Dhireal
@@ -41,7 +50,7 @@
 > Polish Translation.
 
 ***
-## Lifestyle (Legacy version)
+## Lifestyle (first release)
 ### Angry
 > Creator, development lead, programming, animation, sound editing, art and portuguese localization.
 ### Dhireal
