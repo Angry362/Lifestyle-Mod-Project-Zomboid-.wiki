@@ -27,6 +27,8 @@
 > Playtesting.
 ### Kurson
 > Polish localization.
+### DR Nitropic
+> Spanish localization.
 
 ***
 ## Lifestyle: Hobbies 0.1 (Music Update)
@@ -47,7 +49,7 @@
 ### TW_Billy
 > Chinese localization.
 ### DOM1NO
-> Polish Translation.
+> Polish localization.
 
 ***
 ## Lifestyle (first release)
