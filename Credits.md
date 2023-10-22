@@ -8,6 +8,8 @@
 > Moodle and tiles art.
 ### Xianah
 > French localization.
+### Dhireal
+> Playtesting.
 
 ***
 ## Lifestyle: Hobbies 0.2 (Disco Update):
