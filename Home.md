@@ -1,6 +1,6 @@
-# Welcome to Lifestyle's wiki page!
-
-![](https://i.imgur.com/1TUurEN.png)
+![banner](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/b5295f09-b47d-4e54-8758-cd877519682e)
+![aboutthispage](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/3e68d909-961a-4b75-b9de-0dd281d273f7)
+![aboutthispage_icon](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/475a0fae-8be5-4d39-a0a6-5b3cad439d9c)
 
 In this wiki you can find more information regarding the mod and it's features, as well as how to send bug reports and how to contact us. This page is constantly being worked on and updated, so it's possible that some topics may be missing or are outdated.
 
