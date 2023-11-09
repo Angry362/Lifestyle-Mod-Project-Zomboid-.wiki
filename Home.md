@@ -2,7 +2,7 @@
 ![aboutthispage](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/3e68d909-961a-4b75-b9de-0dd281d273f7)
 <img align="left" width="200" src="https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/475a0fae-8be5-4d39-a0a6-5b3cad439d9c" />
 
-[Lifestyle](https://steamcommunity.com/workshop/filedetails/?id=2997342681) is a mod developed for [Project Zomboid](https://store.steampowered.com/app/108600/Project_Zomboid/) with the goal of expanding it's late-game content by improving and adding to the complexity of the simulated life of our characters. It was created by [Angry](https://steamcommunity.com/profiles/76561198048633600/), but has since then gathered a small [community](https://discord.gg/3kMewfwkHw) of supporters. The goal of this wiki is to serve as a repository of Lifestyle related information, useful for both new and experienced players and for other modders.
+[Lifestyle](https://steamcommunity.com/workshop/filedetails/?id=2997342681) is a mod developed for [Project Zomboid](https://pzwiki.net/wiki/Main_Page) with the goal of expanding it's late-game content by improving and adding to the complexity of the simulated life of our characters. It was created by [Angry](https://steamcommunity.com/profiles/76561198048633600/), but has since then gathered a small [community](https://discord.gg/3kMewfwkHw) of supporters. The goal of this wiki is to serve as a repository of Lifestyle related information, useful for both new and experienced players and for other modders.
 
 **Please use the following links to navigate the wiki:**
 
