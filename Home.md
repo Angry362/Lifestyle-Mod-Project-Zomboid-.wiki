@@ -7,6 +7,7 @@
 **Please use the following links to navigate the wiki:**
 
 ***
+![importantpages](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/assets/138312991/ee04e70e-238a-43da-a875-b9d388bc67e4)
 
 > ## INTRODUCTION
 >* [What is Lifestyle ](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/What-is-Lifestyle)
