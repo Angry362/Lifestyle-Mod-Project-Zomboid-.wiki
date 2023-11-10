@@ -43,8 +43,25 @@ __TOC__
 | 
 |}
 
-
 == Skills ==
+{| class="wikitable" 
+|- style="font-weight:bold; font-size:18px; background-color:#efefef;"
+! Mechanic
+! style="text-align:center;" | Ver. Added
+! Description
+|-
+| style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Dancing
+| style="text-align:center;" | 0.2
+| 
+|-
+| style="font-size:16px;" | Music
+| style="text-align:center;" | 0.1
+| 
+|-
+| Meditation
+| style="text-align:center;" | First Public<br />Release
+| 
+|}
 
 == Traits ==
 
