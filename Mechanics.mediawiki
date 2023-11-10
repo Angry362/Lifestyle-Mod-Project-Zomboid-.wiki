@@ -1,0 +1,55 @@
+Mechanics are aspects of the mod which require detailed discussion. Herein is a brief about each mechanic and a link to a more detailed page.
+
+__TOC__
+
+	
+== Interactions ==
+{| class="wikitable" 
+|- style="font-weight:bold; font-size:18px; background-color:#efefef;"
+! Mechanic
+! style="text-align:center;" | Ver. Added
+! Description
+|-
+| style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Clothing instant change and presets
+| style="text-align:center;" | TBA
+| 
+|-
+| style="font-size:16px;" | Sitting and lying on furniture
+| style="text-align:center;" | TBA
+| 
+|-
+| Hygiene
+| style="text-align:center;" | TBA
+| 
+|-
+| Cleaning
+| style="text-align:center;" | TBA
+| 
+|-
+| Playing the DJ Booth
+| style="text-align:center;" | 0.2
+| 
+|-
+| Listen and dance to music
+| style="text-align:center;" | 0.2
+| 
+|-
+| Playing musical instruments
+| style="text-align:center;" | 0.1
+| 
+|-
+| [[https://github-production-user-asset-6210df.s3.amazonaws.com/138312991/281936391-6c8dd1ba-3026-4caf-8aad-f23b62fd62af.png]] [https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation Meditate]
+| style="text-align:center;" | First Public <br />Release
+| 
+|}
+
+
+== Skills ==
+
+== Traits ==
+
+== Items ==
+
+== Tiles/Furniture ==
+
+== External ==
