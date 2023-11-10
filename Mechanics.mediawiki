@@ -10,6 +10,10 @@ __TOC__
 ! style="text-align:center;" | Ver. Added
 ! Description
 |-
+| Playing the Piano
+| style="text-align:center;" | TBA
+| 
+|-
 | style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Clothing instant change and presets
 | style="text-align:center;" | TBA
 | 
