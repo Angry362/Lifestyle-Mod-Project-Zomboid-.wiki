@@ -11,23 +11,23 @@ __TOC__
 ! Description
 |-
 | Playing the Piano
-| style="text-align:center;" | TBA
+| style="text-align:center;" | 0.3 (wip)
 | 
 |-
 | style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Clothing instant change and presets
-| style="text-align:center;" | TBA
+| style="text-align:center;" | 0.3 (wip)
 | 
 |-
 | style="font-size:16px;" | Sitting and lying on furniture
-| style="text-align:center;" | TBA
+| style="text-align:center;" | 0.3 (wip)
 | 
 |-
 | Hygiene
-| style="text-align:center;" | TBA
+| style="text-align:center;" | 0.3 (wip)
 | 
 |-
 | Cleaning
-| style="text-align:center;" | TBA
+| style="text-align:center;" | 0.3 (wip)
 | 
 |-
 | Playing the DJ Booth
@@ -64,7 +64,7 @@ __TOC__
 |-
 | Meditation
 | style="text-align:center;" | First Public<br />Release
-| 
+| Sit down and focus to alleviate stress, become a mindfulness guru.
 |}
 
 == Traits ==
