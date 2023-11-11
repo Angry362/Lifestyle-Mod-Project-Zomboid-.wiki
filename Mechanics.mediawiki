@@ -44,7 +44,7 @@ __TOC__
 |-
 | [[https://github-production-user-asset-6210df.s3.amazonaws.com/138312991/281936391-6c8dd1ba-3026-4caf-8aad-f23b62fd62af.png]] [https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation Meditate]
 | style="text-align:center;" | First Public <br />Release
-| 
+| Sit down and focus to alleviate stress, become a mindfulness guru.
 |}
 
 == Skills ==
@@ -64,7 +64,7 @@ __TOC__
 |-
 | Meditation
 | style="text-align:center;" | First Public<br />Release
-| Sit down and focus to alleviate stress, become a mindfulness guru.
+| 
 |}
 
 == Traits ==
