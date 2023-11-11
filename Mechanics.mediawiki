@@ -40,7 +40,7 @@ __TOC__
 |-
 | Playing musical instruments
 | style="text-align:center;" | 0.1
-| 
+| Adds functionality to vanilla and custom instruments
 |-
 | [[https://github-production-user-asset-6210df.s3.amazonaws.com/138312991/281936391-6c8dd1ba-3026-4caf-8aad-f23b62fd62af.png]] [https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation Meditate]
 | style="text-align:center;" | First Public <br />Release
@@ -56,15 +56,15 @@ __TOC__
 |-
 | style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Dancing
 | style="text-align:center;" | 0.2
-| 
+| Unlocks new and more difficult dance moves, miss and fall less
 |-
 | style="font-size:16px;" | Music
 | style="text-align:center;" | 0.1
-| 
+| Unlocks new options and more complex songs, miss less and improves the mood of other characters
 |-
 | Meditation
 | style="text-align:center;" | First Public<br />Release
-| 
+| Improves the efficiency of meditation and unlocks new and strong abilities 
 |}
 
 == Traits ==
