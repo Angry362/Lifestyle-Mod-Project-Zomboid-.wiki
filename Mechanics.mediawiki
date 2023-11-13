@@ -12,35 +12,35 @@ __TOC__
 |-
 | Playing the Piano
 | style="text-align:center;" | 0.3 (wip)
-| 
+| You can now sit down on the piano stool and play the piano, uses the music skill.
 |-
 | style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Clothing instant change and presets
 | style="text-align:center;" | 0.3 (wip)
-| 
+| Use wardrobes and dressers to define and change outfits with the click of a button, gearing up for a loot run or changing into more comfortable clothes when you arrive home has never been faster.
 |-
 | style="font-size:16px;" | Sitting and lying on furniture
 | style="text-align:center;" | 0.3 (wip)
-| 
+| Players can now sit and lay down on furniture, enabling a whole new range of activities.
 |-
 | Hygiene
 | style="text-align:center;" | 0.3 (wip)
-| 
+| Keep your character hygiene high and bathroom needs low to maintain a good mood and health.
 |-
 | Cleaning
 | style="text-align:center;" | 0.3 (wip)
-| 
+| Players can now use the broom and mop to keep their surroundings clean.
 |-
 | Playing the DJ Booth
 | style="text-align:center;" | 0.2
-| 
+| Using the new dj booth musicians can use an interactive panel to play electronic music, use and create loops and add sounds and effects.
 |-
 | Listen and dance to music
 | style="text-align:center;" | 0.2
-| 
+| Listening to musicians or the jukebox will improve your character's mood, dance to music to increase happiness and lose weight.
 |-
 | Playing musical instruments
 | style="text-align:center;" | 0.1
-| Adds functionality to vanilla and custom instruments
+| Adds functionality to vanilla and custom instruments, form a band and play to reduce boredom and unhappiness.
 |-
 | [[https://github-production-user-asset-6210df.s3.amazonaws.com/138312991/281936391-6c8dd1ba-3026-4caf-8aad-f23b62fd62af.png]] [https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Meditation Meditate]
 | style="text-align:center;" | First Public <br />Release
