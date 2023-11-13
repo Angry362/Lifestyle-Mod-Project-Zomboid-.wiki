@@ -68,6 +68,48 @@ __TOC__
 |}
 
 == Traits ==
+{| class="wikitable" 
+|- style="font-weight:bold; font-size:18px; background-color:#efefef;"
+! Mechanic
+! style="text-align:center;" | Ver. Added
+! Description
+|-
+| style="font-size:13px; font-family:Arial, Helvetica, sans-serif !important;" | Clean Freak
+| style="text-align:center;" | 0.3 (wip)
+| 
+|-
+| style="font-size:16px;" | Tidy
+| style="text-align:center;" | 0.3 (wip)
+| 
+|-
+| Sloppy
+| style="text-align:center;" | 0.3 (wip)
+| 
+|-
+| Party Animal
+| style="text-align:center;" | 0.2
+| 
+|-
+| Killjoy
+| style="text-align:center;" | 0.2
+| 
+|-
+| Virtuoso
+| style="text-align:center;" | 0.1
+| 
+|-
+| Tone-deaf 
+| style="text-align:center;" | 0.1
+| 
+|-
+| Disciplined
+| style="text-align:center;" | First Public<br />Release
+| 
+|-
+| Couch Potato
+| style="text-align:center;" | First Public<br />Release
+| 
+|}
 
 == Items ==
 
