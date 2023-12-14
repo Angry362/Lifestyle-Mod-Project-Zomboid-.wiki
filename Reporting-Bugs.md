@@ -2,7 +2,7 @@
 
 ## To report a bug please follow this format:
 
-**1. Make sure the issue hasn't been answered [answered in the F.A.Q.](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/Collaborators)**
+**1. Make sure the issue hasn't been answered [answered in the F.A.Q.](https://github.com/Angry362/Lifestyle-Mod-Project-Zomboid-/wiki/F.A.Q.)**
 
 **2. What system or mechanic the bug is related to**
 
