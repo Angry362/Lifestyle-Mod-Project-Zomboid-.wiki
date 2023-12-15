@@ -5,7 +5,7 @@ Lifestyle is a modded content expansion for the game Project Zomboid. The mod fo
 <details open>
 <summary></summary>
 <br>
-With several new mechanics and systems this beginner's guide can get rather lengthy so it's recommended to try to get familiar with one activity before coming back to read about and try the next. Each topic covers a different area of the game, with general tips reserved for users already familiar with most of the mod's mechanics but wanting to check something they might have missed. Each topic 
+With several new mechanics and systems this beginner's guide can get rather lengthy so it's recommended to try to get familiar with one activity before coming back to read about and try the next. Each topic covers a different area of the game, with general tips reserved for users already familiar with most of the mod's mechanics but wanting to check something they might have missed. Each topic <span style="color: red">red</span>
 </details>
 
 ***
