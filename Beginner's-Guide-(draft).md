@@ -2,7 +2,7 @@ Lifestyle is a modded content expansion for the game Project Zomboid. The mod fo
 
 ***
 ## Using this Guide
-<details open>
+<details closed>
 <summary>$\textcolor{pink}{\text{(collapse/expand)}}$</summary>
 <br>
 
@@ -11,7 +11,7 @@ Lifestyle is a modded content expansion for the game Project Zomboid. The mod fo
 
 ***
 ## Character Creation
-<details open>
+<details closed>
 <summary>$\textcolor{pink}{\text{(collapse/expand)}}$</summary>
 <br>
 
@@ -24,7 +24,7 @@ Lifestyle is a modded content expansion for the game Project Zomboid. The mod fo
 
 ***
 ## Starting out
-<details open>
+<details closed>
 <summary>$\textcolor{pink}{\text{(collapse/expand)}}$</summary>
 <br>
 lore ipsum
@@ -32,7 +32,7 @@ lore ipsum
 
 ***
 ## Interactions with other players
-<details open>
+<details closed>
 <summary>$\textcolor{pink}{\text{(collapse/expand)}}$</summary>
 <br>
 lore ipsum
@@ -40,7 +40,7 @@ lore ipsum
 
 ***
 ## General Tips
-<details open>
+<details closed>
 <summary>$\textcolor{pink}{\text{(collapse/expand)}}$</summary>
 <br>
 lore ipsum
