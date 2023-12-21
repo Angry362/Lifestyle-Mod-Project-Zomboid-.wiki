@@ -8,6 +8,8 @@
 > Playtesting.
 ### UmaArtistaSemRosto, Art
 > Art design, tiles design.
+### Ruby, Translation and Testing
+> Playtesting and russian localization.
 ### Xianah, Translation
 > French localization.
 ### Special thanks
